@@ -5,7 +5,6 @@ I first made it in my first year of university and later added more features,
 a cleaner design and a safer calculation engine.
 
 ## Screenshots
-| Dark theme | Light theme with history |
 |---|---|
 | ![Dark theme](screenshot_dark.png) | ![Light theme with history](screenshot_light.png) |
 
